@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aditya Computer Academy - Excellence in Computer Education</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Playfair+Display: wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://accounts.google.com/gsi/client" async defer></script>
+</head>
+<body>
+    <!-- Main Website -->
+    <div class="main-website" id="mainWebsite">
+        <!-- Navigation -->
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <img src="logo png.png" alt="ACA">
+                    <span>Aditya Computer Academy</span>
+                </div>
+                
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#courses" class="nav-link">Courses</a></li>
+                    <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                    <li><a href="#tribute" class="nav-link">Tribute</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-background">
+                <div class="floating-shapes">
+                    <div class="shape shape-1"></div>
+                    <div class="shape shape-2"></div>
+                    <div class="shape shape-3"></div>
+                    <div class="shape shape-4"></div>
+                </div>
+            </div>
+            
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        <span class="gradient-text">Aditya Computer Academy</span>
+                        <br>
+                        <span class="typing-text">Excellence in Computer Education</span>
+                    </h1>
+                    <p class="hero-description">
+                        Established in 2021, we are dedicated to providing practical computer education 
+                        that shapes careers and transforms lives. Located at Pendrawan. 
+                    </p>
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <span class="stat-number" data-target="500">0</span>
+                            <span class="stat-label">Students Trained</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number" data-target="5">0</span>
+                            <span class="stat-label">Years Experience</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number" data-target="95">0</span>
+                            <span class="stat-label">Success Rate %</span>
+                        </div>
+                    </div>
+                    <div class="hero-buttons">
+                        <button class="btn btn-primary" onclick="scrollToSection('courses')">
+                            <i class="fas fa-graduation-cap"></i>
+                            Explore Courses
+                        </button>
+                        <button class="btn btn-outline" onclick="scrollToSection('tribute')">
+                            <i class="fas fa-heart"></i>
+                            Read Tribute
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="hero-image">
+                    <div class="academy-showcase">
+                        <img src="codingfinal.jpg" alt="Computer Education" class="showcase-img">
+                        <div class="showcase-overlay">
+                            
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">About Our Academy</h2>
+                    <p class="section-subtitle">Discover our journey of excellence in computer education</p>
+                </div>
+
+                <div class="about-content">
+                    <div class="about-text">
+                        <div class="about-card">
+                            <div class="card-icon">
+                                <i class="fas fa-university"></i>
+                            </div>
+                            <h3>Our Story</h3>
+                            <p>
+                                Founded in 2021, Aditya Computer Academy has been a beacon of practical computer education. 
+                                Located near SBI ATM, Pendrawan, we focus on hands-on learning rather than 
+                                theoretical approach, ensuring our students are industry-ready.
+                            </p>
+                        </div>
+
+                        <div class="about-card">
+                            <div class="card-icon">
+                                <i class="fas fa-target"></i>
+                            </div>
+                            <h3>🎯 Our Mission</h3>
+                            <p>
+                                To provide quality computer education with practical approach, making technology 
+                                accessible to everyone and bridging the digital divide in our community.
+                            </p>
+                        </div>
+
+                        <div class="about-card">
+                            <div class="card-icon">
+                                <i class="fas fa-eye"></i>
+                            </div>
+                            <h3>Our Vision</h3>
+                            <p>
+                                To be the leading computer training institute in the region, known for producing 
+                                skilled professionals who contribute to the digital transformation of society.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="founder-section">
+                        <div class="founder-card">
+                            <div class="founder-image">
+                                <img src="sawan image.jpg" alt="Sawan Kumar Aditya">
+                                <div class="founder-badge">
+                                    <i class="fas fa-award"></i>
+                                </div>
+                            </div>
+                            
+                            <div class="founder-info">
+                                <h3>Sawan Aditya</h3>
+                                <p class="founder-title">Founder & Lead Instructor</p>
+                                
+                                <div class="founder-details">
+                                    <div class="detail-item">
+                                        <i class="fas fa-graduation-cap"></i>
+                                        <span>Expert in Computer Applications</span>
+                                    </div>
+                                    <div class="detail-item">
+                                        <i class="fas fa-chalkboard-teacher"></i>
+                                        <span>Practical Teaching Approach</span>
+                                    </div>
+                                    <div class="detail-item">
+                                        <i class="fas fa-users"></i>
+                                        <span>500+ Students Mentored</span>
+                                    </div>
+                                </div>
+
+                                <p class="founder-description">
+                                    A passionate educator who believes in practical learning over theoretical knowledge. 
+                                    Sir focuses on hands-on training, ensuring every student gains real-world skills 
+                                    that make them job-ready.
+                                </p>
+
+                                <div class="social-links">
+                                    <a href="https://www.instagram.com/its_sinu_aditya?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" class="social-link">
+                                        <i class="fab fa-instagram"></i>
+                                    </a>
+                                    <a href="https://www.facebook.com/sawan.aditya.7/" class="social-link">
+                                        <i class="fab fa-facebook"></i>
+                                    </a>
+                                    
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Courses Section -->
+        <section id="courses" class="courses-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Our Courses</h2>
+                    <p class="section-subtitle">Comprehensive computer training programs for all levels</p>
+                </div>
+
+                <div class="courses-grid">
+                    <div class="course-card premium">
+                        <div class="course-badge">Most Popular</div>
+                        <div class="course-icon">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                        <h3>DCA (Diploma in Computer Applications)</h3>
+                        <p class="course-duration">1 Year Program</p>
+                        <p class="course-description">
+                            Comprehensive computer course covering MS Office, Internet, Tally, and practical applications.
+                        </p>
+                        <ul class="course-features">
+                            <li><i class="fas fa-check"></i> MS Office Suite</li>
+                            <li><i class="fas fa-check"></i> Tally Accounting</li>
+                            <li><i class="fas fa-check"></i> Internet & Email</li>
+                            <li><i class="fas fa-check"></i> Practical Projects</li>
+                        </ul>
+                        <div class="course-footer">
+                            <button class="btn btn-primary">Enroll Now</button>
+                        </div>
+                    </div>
+
+                    <div class="course-card">
+                        <div class="course-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <h3>PGDCA (Post Graduate Diploma)</h3>
+                        <p class="course-duration">1 Year Advanced Program</p>
+                        <p class="course-description">
+                            Advanced computer applications including MS Office , Tally , programming &  database management.
+                        </p>
+                        <ul class="course-features">
+                            <li><i class="fas fa-check"></i> MS Office Suite</li>
+                            <li><i class="fas fa-check"></i> Tally Accounting</li>
+                            <li><i class="fas fa-check"></i> Internet & Email</li>
+                            <li><i class="fas fa-check"></i> Practical Projects</li>
+                            <li><i class="fas fa-check"></i> Project Work</li>
+                        </ul>
+                        <div class="course-footer">
+                            <button class="btn btn-primary">Enroll Now</button>
+                        </div>
+                    </div>
+
+                    <div class="course-card">
+                        <div class="course-icon">
+                            <i class="fas fa-university"></i>
+                        </div>
+                        <h3>BCA (Bachelor of Computer Applications)</h3>
+                        <p class="course-duration">3 Years Degree Program</p>
+                        <p class="course-description">
+                            Complete undergraduate degree program in computer applications and programming.
+                        </p>
+                        <ul class="course-features">
+                            <li><i class="fas fa-check"></i> Full Degree Program</li>
+                            <li><i class="fas fa-check"></i> Multiple Programming Languages</li>
+                            <li><i class="fas fa-check"></i> Software Development</li>
+                            <li><i class="fas fa-check"></i> Industry Projects</li>
+                        </ul>
+                        <div class="course-footer">
+                            <button class="btn btn-primary">Enroll Now</button>
+                        </div>
+                    </div>
+
+                    <div class="course-card">
+                        <div class="course-icon">
+                            <i class="fas fa-calculator"></i>
+                        </div>
+                        <h3>Tally Course</h3>
+                        <p class="course-duration">3 Months - 1 Year</p>
+                        <p class="course-description">
+                            Complete Tally training from basic to advanced level including GST and accounting.
+                        </p>
+                        <ul class="course-features">
+                            <li><i class="fas fa-check"></i> Tally Prime</li>
+                            <li><i class="fas fa-check"></i> GST Implementation</li>
+                            <li><i class="fas fa-check"></i> Accounting Basics</li>
+                            <li><i class="fas fa-check"></i> Practical Training</li>
+                        </ul>
+                        <div class="course-footer">
+                            <button class="btn btn-primary">Enroll Now</button>
+                        </div>
+                    </div>
+
+                    <div class="course-card">
+                        <div class="course-icon">
+                            <i class="fas fa-mouse-pointer"></i>
+                        </div>
+                        <h3>Basic Computer Course</h3>
+                        <p class="course-duration">3-6 Months</p>
+                        <p class="course-description">
+                            Foundation course for beginners covering computer basics and essential applications.
+                        </p>
+                        <ul class="course-features">
+                            <li><i class="fas fa-check"></i> Computer Fundamentals</li>
+                            <li><i class="fas fa-check"></i> MS Office Basics</li>
+                            <li><i class="fas fa-check"></i> Internet Browsing</li>
+                        </ul>
+                        <div class="course-footer">
+                            <button class="btn btn-primary">Enroll Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Special Features -->
+                <div class="special-features">
+                    <h3>Why Choose Our Courses?</h3>
+                    <div class="features-grid">
+                        <div class="feature-item">
+                            <i class="fas fa-hands-helping"></i>
+                            <h4>Practical Approach</h4>
+                            <p>Focus on hands-on learning rather than just theory</p>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-plane"></i>
+                            <h4>Educational Tours</h4>
+                            <p>Winter educational trips to places like Mainpat & Bastar</p>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-user-tie"></i>
+                            <h4>Expert Faculty</h4>
+                            <p>Experienced instructors with industry knowledge</p>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-certificate"></i>
+                            <h4>Recognized Certificates</h4>
+                            <p>Industry-recognized certification upon completion</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="gallery-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Our Gallery</h2>
+                    <p class="section-subtitle">Moments captured from our academy life</p>
+                </div>
+
+                <div class="gallery-tabs">
+                    <button class="tab-btn active" data-category="all">All</button>
+                    <button class="tab-btn" data-category="classroom">Classroom</button>
+                    <button class="tab-btn" data-category="events">Events</button>
+                    <button class="tab-btn" data-category="tours">Tours</button>
+                </div>
+
+                <div class="gallery-grid">
+                    <div class="gallery-item" data-category="classroom">
+                        <img src="image1.JPG" alt="Computer Lab">
+                        <div class="gallery-overlay">
+                            <h4>Computer Laboratory</h4>
+                            <p>Modern computer lab with latest equipment</p>
+                            <i class="fas fa-expand gallery-icon"></i>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="classroom">
+                        <img src="image2.jpg" alt="Students Learning">
+                        <div class="gallery-overlay">
+                            <h4>Interactive Learning</h4>
+                            <p>Students engaged in practical sessions</p>
+                            <i class="fas fa-expand gallery-icon"></i>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="events">
+                        <img src="iamge3.jpeg" alt="Certificate Ceremony">
+                        <div class="gallery-overlay">
+                            <h4>Certificate Ceremony</h4>
+                            <p>Proud moment of course completion</p>
+                            <i class="fas fa-expand gallery-icon"></i>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="tours">
+                        <img src="Image4.jpeg" alt="Educational Tour">
+                        <div class="gallery-overlay">
+                            <h4>Mainpat Tour</h4>
+                            <p>Educational tour to beautiful Mainpat</p>
+                            <i class="fas fa-expand gallery-icon"></i>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="tours">
+                        <img src="Image5.jpeg" alt="Bastar Tour">
+                        <div class="gallery-overlay">
+                            <h4>Bastar Expedition</h4>
+                            <p>Exploring the cultural heritage of Bastar</p>
+                            <i class="image"></i>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="events">
+                        <img src="image6.JPG" alt="Workshop">
+                        <div class="gallery-overlay">
+                            <h4>Technical Workshop</h4>
+                            <p>Special workshop on latest technologies</p>
+                            <i class="fas fa-expand gallery-icon"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tribute Section -->
+        <section id="tribute" class="tribute-section">
+            <div class="container">
+                <div class="tribute-content">
+                    <div class="tribute-header">
+                        <h2 class="section-title">A Heartfelt Tribute</h2>
+                        <p class="section-subtitle">To our beloved teacher - Sawan Kumar Aditya Sir</p>
+                    </div>
+
+                    <div class="tribute-card">
+                        <div class="tribute-quote">
+                            <i class="fas fa-quote-left quote-icon"></i>
+                            <blockquote>
+                                "A teacher affects eternity; he can never tell where his influence stops."
+                            </blockquote>
+                            <cite>- Henry Brooks Adams</cite>
+                        </div>
+
+                        <div class="tribute-message">
+                            <div class="message-header">
+                                <h3>🙏 My Guru Dakshina</h3>
+                                <p>A token of gratitude and respect</p>
+                            </div>
+
+                            <div class="personal-message">
+                                <p>
+                                    Dear <strong>Sawan Kumar Aditya Sir</strong>,
+                                </p>
+                                <p>
+                                    This website is my humble attempt to express the gratitude that words cannot fully capture. 
+                                    During my DCA course, you didn't just teach me computer applications - you taught me to think 
+                                    practically, to solve problems, and to approach learning with curiosity and determination.
+                                </p>
+                                <p>
+                                    Your unique teaching methodology of focusing on <strong>practical knowledge over theory</strong> 
+                                    has made all the difference in my understanding.  While others taught from books, you taught 
+                                    from experience.  While others focused on memorization, you emphasized application and 
+                                    real-world skills.
+                                </p>
+                                <p>
+                                    The educational tours to Mainpat and Bastar were not just trips - they were lessons in life, 
+                                    team building, and creating memories that last forever. These experiences showed us that 
+                                    learning extends beyond the classroom walls.
+                                </p>
+                                <p>
+                                    Thank you for believing in practical education, for making learning enjoyable, and for 
+                                    being more than just a teacher - for being a mentor who shaped not just my skills but 
+                                    my perspective towards learning and life.
+                                </p>
+                                <p class="signature">
+                                    With deepest respect and gratitude,<br>
+                                    <strong>Your grateful student</strong> 🙏
+                                </p>
+                            </div>
+
+                            <div class="tribute-highlights">
+                                <h4>What makes Sir special:</h4>
+                                <div class="highlights-grid">
+                                    <div class="highlight-item">
+                                        <i class="fas fa-lightbulb"></i>
+                                        <span>Practical over Theory</span>
+                                    </div>
+                                    <div class="highlight-item">
+                                        <i class="fas fa-heart"></i>
+                                        <span>Caring Mentor</span>
+                                    </div>
+                                    <div class="highlight-item">
+                                        <i class="fas fa-plane"></i>
+                                        <span>Educational Tours</span>
+                                    </div>
+                                    <div class="highlight-item">
+                                        <i class="fas fa-users"></i>
+                                        <span>Student-Centered Approach</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="tribute-footer">
+                            <p>✨ This website is created as a mark of respect and gratitude ✨</p>
+                            <div class="tribute-actions">
+                                <button class="btn btn-primary" onclick="shareAppreciation()">
+                                    <i class="fas fa-share"></i>
+                                    Share This Tribute
+                                </button>
+                                <button class="btn btn-outline" onclick="scrollToSection('contact')">
+                                    <i class="fas fa-envelope"></i>
+                                    Contact Academy
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Contact Us</h2>
+                    <p class="section-subtitle">Get in touch with Aditya Computer Academy</p>
+                </div>
+
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <h3>Visit Our Academy</h3>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4>Address</h4>
+                                <p>Near SBI ATM, Tulsi Nagar<br>Pendrawan, Chhattisgarh</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4>Phone</h4>
+                                <p><a href="tel:+919685613917">+91 9685613917</a></p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4>Email</h4>
+                                <p><a href="mailto:info@adityacomputeracademy.com">info@adityacomputeracademy.com</a></p>
+                            </div>
+                        </div>
+
+                        <div class="social-media">
+                            <h4>🌟 Connect With Us</h4>
+                            <p class="social-description">Stay updated with our latest courses, events, and success stories!</p>
+                            
+                        </div>
+                    </div>
+
+                    <div class="contact-form-section">
+                        <h3>Send Message</h3>
+                        <form class="contact-form" id="contactForm">
+                            <div class="form-group">
+                                <input type="text" id="name" required>
+                                <label for="name">Your Name</label>
+                            </div>
+                            
+                            <div class="form-group">
+                                <input type="email" id="email" required>
+                                <label for="email">Email Address</label>
+                            </div>
+                            
+                            <div class="form-group">
+                                <input type="tel" id="phone" required>
+                                <label for="phone">Phone Number</label>
+                            </div>
+                            
+                            <div class="form-group">
+                                <select id="course" required>
+                                    <option value="">Select Course Interest</option>
+                                    <option value="dca">DCA (1 Year)</option>
+                                    <option value="pgdca">PGDCA (1 Year)</option>
+                                    <option value="bca">BCA (3 Years)</option>
+                                    <option value="tally">Tally Course</option>
+                                    <option value="basic">Basic Computer</option>
+                                </select>
+                                <label for="course">Course Interest</label>
+                            </div>
+                            
+                            <div class="form-group">
+                                <textarea id="message" rows="4" required></textarea>
+                                <label for="message">Your Message</label>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary">
+                                <i class="fas fa-paper-plane"></i>
+                                Send Message
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-section">
+                        <div class="footer-logo">
+                            <img src="logo png.png" alt="ACA">
+                            <h3>Aditya Computer Academy</h3>
+                        </div>
+                        <p>Empowering students through practical computer education since 2021. </p>
+                        <div class="footer-social">
+                            <a href="https://www.instagram.com/adityacomputeracademy/"><i class="fab fa-instagram"></i></a>
+                            <a href="https://www.facebook.com/share/17fEsjqT4d/"><i class="fab fa-facebook"></i></a>
+                            <a href="https://wa.me/919685613917"><i class="fab fa-whatsapp"></i></a>
+                            <a href="tel:+919685613917"><i class="fas fa-phone"></i></a>
+                            <a href="https://g.page/r/CXKmH3QSbaixEBM/review"><i class="fa-solid fa-star"></i>  </a>
+                            
+                        </div>
+                    </div>
+
+                    <div class="footer-section">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#about">About</a></li>
+                            <li><a href="#courses">Courses</a></li>
+                            <li><a href="#gallery">Gallery</a></li>
+                            <li><a href="#tribute">Tribute</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-section">
+                        <h4>Courses</h4>
+                        <ul>
+                            <li><a href="#courses">DCA (1 Year)</a></li>
+                            <li><a href="#courses">PGDCA (1 Year)</a></li>
+                            <li><a href="#courses">BCA (3 Years)</a></li>
+                            <li><a href="#courses">Tally Course</a></li>
+                            <li><a href="#courses">Basic Computer</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-section">
+                        <h4>Contact Info</h4>
+                        <div class="footer-contact">
+                            <p><i class="fas fa-map-marker-alt"></i> Near SBI ATM, Tulsi Nagar, Pendrawan</p>
+                            <p><i class="fas fa-phone"></i> +91 9685613917</p>
+                            <p><i class="fas fa-envelope"></i> sawanaditya8@gmail.com</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="footer-bottom">
+                    <p>&copy; 2025 Aditya Computer Academy. All rights reserved. </p>
+                    <p class="tribute-credit">
+                        ✨ Website created with love as a tribute to <strong>Sawan Aditya Sir</strong> ✨
+                    </p>
+                </div>
+            </div>
+        </footer>
+
+        <!-- Back to Top -->
+        <button class="back-to-top" id="backToTop">
+            <i class="fas fa-arrow-up"></i>
+        </button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
